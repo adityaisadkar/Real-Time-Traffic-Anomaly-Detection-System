@@ -1,0 +1,6 @@
+{
+  "signal_id": "string",
+  "vehicle_count": "integer",
+  "avg_speed": "integer",
+  "timestamp": "float"
+}
